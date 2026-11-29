@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:41:55.669Z",
+  "generatedAt": "2026-11-29T19:02:00.103Z",
   "source": "https://docs.google.com/spreadsheets/d/14E2W7WBHVCCoZHOgNvSgtmfyr-WgxsfsuN92z7g48Wk/edit?gid=768323261",
   "count": 145,
   "games": [
@@ -661,7 +661,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "45",
         "minAge": "10",
-        "weight": "1.8921",
+        "weight": "1.8911",
         "image": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__original/img/YzJORdIDNza8kmrY6KEU_h2p2Wo=/0x0/filters:format(png)/pic4397932.png",
         "thumbnail": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__small/img/TTxZzwbna07hMcPQ0xaFtT10egE=/fit-in/200x150/filters:strip_icc()/pic4397932.png"
       }
@@ -690,7 +690,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "45",
         "minAge": "10",
-        "weight": "1.8447",
+        "weight": "1.8442",
         "image": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__original/img/B374C04Eip7fmQBGJzgiOTp-jyQ=/0x0/filters:format(jpeg)/pic5100691.jpg",
         "thumbnail": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__small/img/tVSFjSxYEcw7sKj3unIIQV8kxoc=/fit-in/200x150/filters:strip_icc()/pic5100691.jpg"
       }
@@ -1033,7 +1033,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.1898",
+        "weight": "1.1897",
         "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__original/img/jt3kFCHJ3HJ2079dMLwipFZqdQg=/0x0/filters:format(jpeg)/pic6738336.jpg",
         "thumbnail": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__small/img/QVwPXskFikQwBQlrdLJBAiRGgdg=/fit-in/200x150/filters:strip_icc()/pic6738336.jpg"
       }
@@ -1200,7 +1200,7 @@
         "minPlayTime": "60",
         "maxPlayTime": "60",
         "minAge": "10",
-        "weight": "2.1911",
+        "weight": "2.1956",
         "image": "https://cf.geekdo-images.com/EvGtnsBDcfnKiqSiXHothQ__original/img/7yj8nA0ObuZ1w5AYCThEOK6meWA=/0x0/filters:format(jpeg)/pic6605448.jpg",
         "thumbnail": "https://cf.geekdo-images.com/EvGtnsBDcfnKiqSiXHothQ__small/img/bQcyvzYRdMFFvcdQkFVnIRiCPjE=/fit-in/200x150/filters:strip_icc()/pic6605448.jpg"
       }
@@ -1228,7 +1228,7 @@
         "minPlayTime": "20",
         "maxPlayTime": "20",
         "minAge": "8",
-        "weight": "1.0404",
+        "weight": "1.0403",
         "image": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__original/img/hK6k-x_GYfooemrkkRuF0bTvKxE=/0x0/filters:format(jpeg)/pic8780246.jpg",
         "thumbnail": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__small/img/_dNNsSelyw9qUEOIXBRt6PE_1us=/fit-in/200x150/filters:strip_icc()/pic8780246.jpg"
       }
@@ -1331,13 +1331,13 @@
         "year": "2020",
         "minPlayers": "3",
         "maxPlayers": "10",
-        "bestWith": "Best with 6, 8 players",
+        "bestWith": "Best with 6–8 players",
         "recommendedWith": "Recommended with 3–10 players",
         "playingTime": "30",
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.0615",
+        "weight": "1.0611",
         "image": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__original/img/i8nlw_c9CYgJMzixadYVh7GTTPc=/0x0/filters:format(jpeg)/pic5390676.jpg",
         "thumbnail": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__small/img/EJ5gcczwsYvSavYuO4UoNPS45vo=/fit-in/200x150/filters:strip_icc()/pic5390676.jpg"
       }
@@ -2904,7 +2904,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "1.7742",
+        "weight": "1.7743",
         "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
         "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png"
       }
@@ -3362,7 +3362,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "45",
         "minAge": "8",
-        "weight": "1.7398",
+        "weight": "1.739",
         "image": "https://cf.geekdo-images.com/7kLkx3k3ovL8fP-2krPqwA__original/img/NWuaZkfygEeQ7nvi0Ih7_FW9jO0=/0x0/filters:format(jpeg)/pic8758132.jpg",
         "thumbnail": "https://cf.geekdo-images.com/7kLkx3k3ovL8fP-2krPqwA__small/img/yQg2AyLDdtfArqfb866NW2Wv1Es=/fit-in/200x150/filters:strip_icc()/pic8758132.jpg"
       }
