@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:02:00.103Z",
+  "generatedAt": "2026-11-30T23:56:28.620Z",
   "source": "https://docs.google.com/spreadsheets/d/14E2W7WBHVCCoZHOgNvSgtmfyr-WgxsfsuN92z7g48Wk/edit?gid=768323261",
   "count": 145,
   "games": [
@@ -26,7 +26,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "2.3144",
+        "weight": "2.3147",
         "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__original/img/jt70jJDZ1y1FWJs4ZQf5FI8APVY=/0x0/filters:format(jpeg)/pic7149798.jpg",
         "thumbnail": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg"
       }
@@ -333,7 +333,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "60",
         "minAge": "10",
-        "weight": "2.1824",
+        "weight": "2.1812",
         "image": "https://cf.geekdo-images.com/IwczsFUMHhIyI_39wFaHWw__original/img/jHHxcaBR6CKa16JvSEd5nY0MOsI=/0x0/filters:format(jpeg)/pic4285717.jpg",
         "thumbnail": "https://cf.geekdo-images.com/IwczsFUMHhIyI_39wFaHWw__small/img/ZYxFKVVLpPbjfxRw4OXpvQMrQto=/fit-in/200x150/filters:strip_icc()/pic4285717.jpg"
       }
@@ -1144,7 +1144,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "90",
         "minAge": "13",
-        "weight": "2.9119",
+        "weight": "2.9106",
         "image": "https://cf.geekdo-images.com/0xqF_KyOb7V26Lu5YT3fxw__original/img/uqxMcj1QPt-U34drYdL6mmv2eos=/0x0/filters:format(jpeg)/pic6699821.jpg",
         "thumbnail": "https://cf.geekdo-images.com/0xqF_KyOb7V26Lu5YT3fxw__small/img/ABTwzzMGekkz2jVl01LC4789TcQ=/fit-in/200x150/filters:strip_icc()/pic6699821.jpg"
       }
@@ -1556,7 +1556,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "25",
         "minAge": "8",
-        "weight": "1.2423",
+        "weight": "1.2421",
         "image": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__original/img/HT6NQPT0cSFcZXjSewtjTO_NBAE=/0x0/filters:format(png)/pic8443569.png",
         "thumbnail": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__small/img/4p4Xydg0tze9UFcd6oUbCnVyxCw=/fit-in/200x150/filters:strip_icc()/pic8443569.png"
       }
@@ -1707,7 +1707,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "1.5191",
+        "weight": "1.5187",
         "image": "https://cf.geekdo-images.com/_lI2eUDHfesfe5SswJiFAg__original/img/H4XHVffQ4SOxgWoG396I9LUrwg8=/0x0/filters:format(png)/pic4783831.png",
         "thumbnail": "https://cf.geekdo-images.com/_lI2eUDHfesfe5SswJiFAg__small/img/tCTP0XMMmsAfNqzb0iYmp0b-YUc=/fit-in/200x150/filters:strip_icc()/pic4783831.png"
       }
@@ -2876,7 +2876,7 @@
         "minPlayTime": "90",
         "maxPlayTime": "120",
         "minAge": "13",
-        "weight": "4.0783",
+        "weight": "4.078",
         "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__original/img/9uLd9C3XAvInLCLhAoXqKVk56zs=/0x0/filters:format(jpeg)/pic7013651.jpg",
         "thumbnail": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__small/img/aUlIih2_R7P8IYKeyNl2heLQbu8=/fit-in/200x150/filters:strip_icc()/pic7013651.jpg"
       }
@@ -2904,7 +2904,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "1.7743",
+        "weight": "1.774",
         "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
         "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png"
       }
@@ -3143,7 +3143,7 @@
         "minPlayTime": "120",
         "maxPlayTime": "120",
         "minAge": "12",
-        "weight": "3.2736",
+        "weight": "3.2735",
         "image": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__original/img/thIqWDnH9utKuoKVEUqveDixprI=/0x0/filters:format(jpeg)/pic3536616.jpg",
         "thumbnail": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__small/img/BTxqxgYay5tHJfVoJ2NF5g43_gA=/fit-in/200x150/filters:strip_icc()/pic3536616.jpg"
       }
