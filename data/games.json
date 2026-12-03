@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:31:47.098Z",
+  "generatedAt": "2026-12-03T13:08:12.081Z",
   "source": "https://docs.google.com/spreadsheets/d/14E2W7WBHVCCoZHOgNvSgtmfyr-WgxsfsuN92z7g48Wk/edit?gid=768323261",
   "count": 145,
   "games": [
@@ -26,7 +26,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "2.3147",
+        "weight": "2.3146",
         "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__original/img/jt70jJDZ1y1FWJs4ZQf5FI8APVY=/0x0/filters:format(jpeg)/pic7149798.jpg",
         "thumbnail": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg"
       }
@@ -83,7 +83,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "45",
         "minAge": "8",
-        "weight": "1.7747",
+        "weight": "1.7753",
         "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png",
         "thumbnail": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__small/img/ccsXKrdGJw-YSClWwzVUwk5Nh9Y=/fit-in/200x150/filters:strip_icc()/pic6973671.png"
       }
@@ -112,7 +112,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "45",
         "minAge": "8",
-        "weight": "2.0812",
+        "weight": "2.0831",
         "image": "https://cf.geekdo-images.com/843kZ6WR0HfyXWEybA6L7A__original/img/VtYGvhy_YCSw14FpV8FGzv0eMe4=/0x0/filters:format(jpeg)/pic4930887.jpg",
         "thumbnail": "https://cf.geekdo-images.com/843kZ6WR0HfyXWEybA6L7A__small/img/sOiQSPo_DM7G1Om0PF1T2Z8ACcA=/fit-in/200x150/filters:strip_icc()/pic4930887.jpg"
       }
@@ -196,7 +196,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "15",
         "minAge": "7",
-        "weight": "1.2884",
+        "weight": "1.2887",
         "image": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__original/img/WA2NRNJx83xq81H2dnnwEDV2Ork=/0x0/filters:format(jpeg)/pic2463443.jpg",
         "thumbnail": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__small/img/nC_gG-4CYy7VBfYez2qSfTkU2ik=/fit-in/200x150/filters:strip_icc()/pic2463443.jpg"
       }
@@ -480,7 +480,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "45",
         "minAge": "12",
-        "weight": "1.6665",
+        "weight": "1.6662",
         "image": "https://cf.geekdo-images.com/pjAJMBAvermX3JR04Iy4qw__original/img/cKSo-rY2884MjF9eJdecHJOlzQ4=/0x0/filters:format(png)/pic9797400.png",
         "thumbnail": "https://cf.geekdo-images.com/pjAJMBAvermX3JR04Iy4qw__small/img/RTXnBcJU1zMOh7gBByEhrr7L6f8=/fit-in/200x150/filters:strip_icc()/pic9797400.png"
       }
@@ -690,7 +690,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "45",
         "minAge": "10",
-        "weight": "1.8442",
+        "weight": "1.8445",
         "image": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__original/img/B374C04Eip7fmQBGJzgiOTp-jyQ=/0x0/filters:format(jpeg)/pic5100691.jpg",
         "thumbnail": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__small/img/tVSFjSxYEcw7sKj3unIIQV8kxoc=/fit-in/200x150/filters:strip_icc()/pic5100691.jpg"
       }
@@ -914,7 +914,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "15",
         "minAge": "10",
-        "weight": "1.2347",
+        "weight": "1.2341",
         "image": "https://cf.geekdo-images.com/TGHPcdYEnD3_QzMohEIrNw__original/img/BjCphUnm_GLYJ2I1VAkxqNiNTWk=/0x0/filters:format(png)/pic9206059.png",
         "thumbnail": "https://cf.geekdo-images.com/TGHPcdYEnD3_QzMohEIrNw__small/img/0bZIFaJEW-3FquBb8jY-SqrrUx8=/fit-in/200x150/filters:strip_icc()/pic9206059.png"
       }
@@ -968,7 +968,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "15",
         "minAge": "13",
-        "weight": "1.414",
+        "weight": "1.4147",
         "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__original/img/ayAAWBK1rAEumARNmROsOtvqW-4=/0x0/filters:format(jpeg)/pic2016054.jpg",
         "thumbnail": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__small/img/vuR_0PCX1w2EkjO_LbchOHZPOwU=/fit-in/200x150/filters:strip_icc()/pic2016054.jpg"
       }
@@ -1033,7 +1033,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.1897",
+        "weight": "1.1896",
         "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__original/img/jt3kFCHJ3HJ2079dMLwipFZqdQg=/0x0/filters:format(jpeg)/pic6738336.jpg",
         "thumbnail": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__small/img/QVwPXskFikQwBQlrdLJBAiRGgdg=/fit-in/200x150/filters:strip_icc()/pic6738336.jpg"
       }
@@ -1116,7 +1116,7 @@
         "minPlayTime": "10",
         "maxPlayTime": "10",
         "minAge": "8",
-        "weight": "1.1441",
+        "weight": "1.1429",
         "image": "https://cf.geekdo-images.com/faJfKYz6tG8JvDYqYHBjHg__original/img/-DwgkWe6yIa2GAaf5VugWHMNrH4=/0x0/filters:format(jpeg)/pic5322689.jpg",
         "thumbnail": "https://cf.geekdo-images.com/faJfKYz6tG8JvDYqYHBjHg__small/img/JGJi0rrNusi2_aZ3d9SCN9wp4aw=/fit-in/200x150/filters:strip_icc()/pic5322689.jpg"
       }
@@ -1144,7 +1144,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "90",
         "minAge": "13",
-        "weight": "2.9106",
+        "weight": "2.9095",
         "image": "https://cf.geekdo-images.com/0xqF_KyOb7V26Lu5YT3fxw__original/img/uqxMcj1QPt-U34drYdL6mmv2eos=/0x0/filters:format(jpeg)/pic6699821.jpg",
         "thumbnail": "https://cf.geekdo-images.com/0xqF_KyOb7V26Lu5YT3fxw__small/img/ABTwzzMGekkz2jVl01LC4789TcQ=/fit-in/200x150/filters:strip_icc()/pic6699821.jpg"
       }
@@ -1200,7 +1200,7 @@
         "minPlayTime": "60",
         "maxPlayTime": "60",
         "minAge": "10",
-        "weight": "2.1969",
+        "weight": "2.199",
         "image": "https://cf.geekdo-images.com/EvGtnsBDcfnKiqSiXHothQ__original/img/7yj8nA0ObuZ1w5AYCThEOK6meWA=/0x0/filters:format(jpeg)/pic6605448.jpg",
         "thumbnail": "https://cf.geekdo-images.com/EvGtnsBDcfnKiqSiXHothQ__small/img/bQcyvzYRdMFFvcdQkFVnIRiCPjE=/fit-in/200x150/filters:strip_icc()/pic6605448.jpg"
       }
@@ -1228,7 +1228,7 @@
         "minPlayTime": "20",
         "maxPlayTime": "20",
         "minAge": "8",
-        "weight": "1.0403",
+        "weight": "1.0401",
         "image": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__original/img/hK6k-x_GYfooemrkkRuF0bTvKxE=/0x0/filters:format(jpeg)/pic8780246.jpg",
         "thumbnail": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__small/img/_dNNsSelyw9qUEOIXBRt6PE_1us=/fit-in/200x150/filters:strip_icc()/pic8780246.jpg"
       }
@@ -1337,7 +1337,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.0611",
+        "weight": "1.0593",
         "image": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__original/img/i8nlw_c9CYgJMzixadYVh7GTTPc=/0x0/filters:format(jpeg)/pic5390676.jpg",
         "thumbnail": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__small/img/EJ5gcczwsYvSavYuO4UoNPS45vo=/fit-in/200x150/filters:strip_icc()/pic5390676.jpg"
       }
@@ -1502,7 +1502,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.4843",
+        "weight": "1.4845",
         "image": "https://cf.geekdo-images.com/m_RzXpHURC0_xLkvRSR_sw__original/img/hSvWgiRYJCTTuoLOWTW3c8sYtl8=/0x0/filters:format(jpeg)/pic3043734.jpg",
         "thumbnail": "https://cf.geekdo-images.com/m_RzXpHURC0_xLkvRSR_sw__small/img/OfgWmkGJj5BgOO0zFHEtP5CHfbU=/fit-in/200x150/filters:strip_icc()/pic3043734.jpg"
       }
@@ -1736,7 +1736,7 @@
         "minPlayTime": "10",
         "maxPlayTime": "10",
         "minAge": "7",
-        "weight": "1.04",
+        "weight": "1.039",
         "image": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__original/img/snPIUx3vjhuVAkjMAnxN1PfpW3c=/0x0/filters:format(png)/pic6811649.png",
         "thumbnail": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__small/img/OAi6sxJMeIyuP7ANxhDNRu08wUY=/fit-in/200x150/filters:strip_icc()/pic6811649.png"
       }
@@ -1897,7 +1897,7 @@
         "minPlayTime": "25",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.4945",
+        "weight": "1.4946",
         "image": "https://cf.geekdo-images.com/T-eq9Ux4gkmqfEXry8HC1w__original/img/FgPzhjwC0X0-6ZNLhowN8iccREA=/0x0/filters:format(jpeg)/pic9018430.jpg",
         "thumbnail": "https://cf.geekdo-images.com/T-eq9Ux4gkmqfEXry8HC1w__small/img/6OG1_bmI_3NkAeD-IT9dJnFHmmc=/fit-in/200x150/filters:strip_icc()/pic9018430.jpg"
       }
@@ -2104,7 +2104,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "8",
-        "weight": "1.0664",
+        "weight": "1.0662",
         "image": "https://cf.geekdo-images.com/blW_a3O5Md5bE1jFygJ6SA__original/img/rbBCCKoEY8QvfaXeDSySuVVTUXk=/0x0/filters:format(jpeg)/pic697422.jpg",
         "thumbnail": "https://cf.geekdo-images.com/blW_a3O5Md5bE1jFygJ6SA__small/img/s9q6W3Z7i4uW8x9CYZuL8wHzesE=/fit-in/200x150/filters:strip_icc()/pic697422.jpg"
       }
@@ -2257,7 +2257,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "1.1584",
+        "weight": "1.1581",
         "image": "https://cf.geekdo-images.com/Xy0W9NtEpX0EVjwgxO3IEA__original/img/WdLBZcryNqysYsyC3PNF9FeaPWQ=/0x0/filters:format(png)/pic4621571.png",
         "thumbnail": "https://cf.geekdo-images.com/Xy0W9NtEpX0EVjwgxO3IEA__small/img/1gKeE2_50dXcL03gH3cEU-Ixj6c=/fit-in/200x150/filters:strip_icc()/pic4621571.png"
       }
@@ -2499,7 +2499,7 @@
         "minPlayTime": "60",
         "maxPlayTime": "90",
         "minAge": "14",
-        "weight": "3.8441",
+        "weight": "3.8443",
         "image": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__original/img/E0s2LvtFA1L5YKk-_44D4u2VD2s=/0x0/filters:format(jpeg)/pic4254509.jpg",
         "thumbnail": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__small/img/ACovMZzGGIsBRyEQXFnsT8282NM=/fit-in/200x150/filters:strip_icc()/pic4254509.jpg"
       }
@@ -2671,7 +2671,7 @@
         "minPlayTime": "60",
         "maxPlayTime": "60",
         "minAge": "14",
-        "weight": "1.6589",
+        "weight": "1.6581",
         "image": "https://cf.geekdo-images.com/BBgLFKUzr6tcKtlIM2JSFw__original/img/fll2MuTBPVKb7fyBJ8D-4_c1XHM=/0x0/filters:format(jpeg)/pic2075830.jpg",
         "thumbnail": "https://cf.geekdo-images.com/BBgLFKUzr6tcKtlIM2JSFw__small/img/JD5L_XrtkaKINUj8ILZqFMGcTsE=/fit-in/200x150/filters:strip_icc()/pic2075830.jpg"
       }
@@ -2876,7 +2876,7 @@
         "minPlayTime": "90",
         "maxPlayTime": "120",
         "minAge": "13",
-        "weight": "4.078",
+        "weight": "4.0782",
         "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__original/img/9uLd9C3XAvInLCLhAoXqKVk56zs=/0x0/filters:format(jpeg)/pic7013651.jpg",
         "thumbnail": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__small/img/aUlIih2_R7P8IYKeyNl2heLQbu8=/fit-in/200x150/filters:strip_icc()/pic7013651.jpg"
       }
@@ -2904,7 +2904,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "30",
         "minAge": "10",
-        "weight": "1.774",
+        "weight": "1.7738",
         "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
         "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png"
       }
@@ -3143,7 +3143,7 @@
         "minPlayTime": "120",
         "maxPlayTime": "120",
         "minAge": "12",
-        "weight": "3.2735",
+        "weight": "3.2737",
         "image": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__original/img/thIqWDnH9utKuoKVEUqveDixprI=/0x0/filters:format(jpeg)/pic3536616.jpg",
         "thumbnail": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__small/img/BTxqxgYay5tHJfVoJ2NF5g43_gA=/fit-in/200x150/filters:strip_icc()/pic3536616.jpg"
       }
@@ -3211,7 +3211,7 @@
         "minPlayTime": "20",
         "maxPlayTime": "20",
         "minAge": "8",
-        "weight": "1.0734",
+        "weight": "1.0733",
         "image": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__original/img/8VjZEG278faO9JZwzce3v3EKssI=/0x0/filters:format(png)/pic3979766.png",
         "thumbnail": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__small/img/PUrzEmTo5kOcK5BOb4cbOOcH86I=/fit-in/200x150/filters:strip_icc()/pic3979766.png"
       }
@@ -3239,7 +3239,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "45",
         "minAge": "10",
-        "weight": "1.9445",
+        "weight": "1.9454",
         "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__original/img/HulJk6gFzp_bxl0wzc2XEMq8NLM=/0x0/filters:format(png)/pic8780293.png",
         "thumbnail": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__small/img/deG3pr-ORZ3JrGvQA-oQNrwh0l0=/fit-in/200x150/filters:strip_icc()/pic8780293.png"
       }
@@ -3267,7 +3267,7 @@
         "minPlayTime": "30",
         "maxPlayTime": "60",
         "minAge": "8",
-        "weight": "1.8181",
+        "weight": "1.8182",
         "image": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__original/img/rWF8r4JXXCQQ7QhiWHhmT-rQ3Pc=/0x0/filters:format(jpeg)/pic8937637.jpg",
         "thumbnail": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__small/img/5G46jv8MFh_BfX67iMSouTMhKxc=/fit-in/200x150/filters:strip_icc()/pic8937637.jpg"
       }
@@ -3389,7 +3389,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "20",
         "minAge": "8",
-        "weight": "1.2193",
+        "weight": "1.2191",
         "image": "https://cf.geekdo-images.com/2V3d4ryhxkS3RoPtDrvpUw__original/img/TP5U-O2eujPBK9IVmmifdfkWwdQ=/0x0/filters:format(jpeg)/pic875761.jpg",
         "thumbnail": "https://cf.geekdo-images.com/2V3d4ryhxkS3RoPtDrvpUw__small/img/NWgNhoxUIF7Lmj1apRkZQhFL6NU=/fit-in/200x150/filters:strip_icc()/pic875761.jpg"
       }
