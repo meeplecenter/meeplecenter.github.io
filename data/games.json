@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:20:09.841Z",
+  "generatedAt": "2026-12-16T04:57:03.013Z",
   "source": "https://docs.google.com/spreadsheets/d/14E2W7WBHVCCoZHOgNvSgtmfyr-WgxsfsuN92z7g48Wk/edit?gid=768323261",
   "count": 145,
   "games": [
@@ -196,7 +196,7 @@
         "minPlayTime": "15",
         "maxPlayTime": "15",
         "minAge": "7",
-        "weight": "1.2881",
+        "weight": "1.2875",
         "image": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__original/img/WA2NRNJx83xq81H2dnnwEDV2Ork=/0x0/filters:format(jpeg)/pic2463443.jpg",
         "thumbnail": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__small/img/nC_gG-4CYy7VBfYez2qSfTkU2ik=/fit-in/200x150/filters:strip_icc()/pic2463443.jpg"
       }
@@ -480,7 +480,7 @@
         "minPlayTime": "45",
         "maxPlayTime": "45",
         "minAge": "12",
-        "weight": "1.6663",
+        "weight": "1.6665",
         "image": "https://cf.geekdo-images.com/pjAJMBAvermX3JR04Iy4qw__original/img/cKSo-rY2884MjF9eJdecHJOlzQ4=/0x0/filters:format(png)/pic9797400.png",
         "thumbnail": "https://cf.geekdo-images.com/pjAJMBAvermX3JR04Iy4qw__small/img/RTXnBcJU1zMOh7gBByEhrr7L6f8=/fit-in/200x150/filters:strip_icc()/pic9797400.png"
       }
@@ -2876,7 +2876,7 @@
         "minPlayTime": "90",
         "maxPlayTime": "120",
         "minAge": "13",
-        "weight": "4.078",
+        "weight": "4.0769",
         "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__original/img/9uLd9C3XAvInLCLhAoXqKVk56zs=/0x0/filters:format(jpeg)/pic7013651.jpg",
         "thumbnail": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__small/img/aUlIih2_R7P8IYKeyNl2heLQbu8=/fit-in/200x150/filters:strip_icc()/pic7013651.jpg"
       }
